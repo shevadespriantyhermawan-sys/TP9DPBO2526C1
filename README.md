@@ -2,6 +2,9 @@
 
 Aplikasi PHP dengan pola **Model-View-Presenter (Strict Passive View)** untuk mengelola data kandidat dan lowongan pekerjaan.
 
+Saya Sheva Desprianty Hermawan dengan NIM [2511645] mengerjakan Tugas Praktikum 9 pada Mata Kuliah Desain dan Pemrograman Berorientasi Objek (DPBO) untuk keberkahan-Nya maka saya tidak melakukan kecurangan seperti yang telah dispesifikasikan. Aamiin
+
+
 ## Desain Program
 
 ### Tabel (database `mvp_kandidat_db`)
